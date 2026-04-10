@@ -20,6 +20,7 @@
           <a href="https://github.com/KayqueBrenno1" target="_blank">Kayque Almeida</a><br>
           <a href="https://github.com/EstRufi" target="_blank">Estela Rufino</a><br>
           <a href="https://github.com/samusilva310109-a11y" target="_blank">Samuel Silva</a><br>
+          <a href="https://github.com/NathanLuna15" target="_blank">Nathan Luna</a><br>
       <td>Criação documento no github/docs</td>
       <td>
       0.1  
