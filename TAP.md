@@ -102,6 +102,14 @@ A ideia base deste sistema consiste na leitura de um um Qr Code que linka para u
 | Suzano | Incentivo a soluções que contribuam para redução de carbono e economia circular |
 | Comunidade Acadêmica | Desenvolvimento de soluções inovadoras e aprendizado prático em sustentabilidade |
 
+## Stakeholders Internos
+
+Interessado em | Interesse
+-------------- | ----------
+Equipe de Governança e Documentação | Garantir a organização do projeto, padronização da documentação no GitHub e definição clara de papéis, responsabilidades e recursos
+Equipe de Estratégia e Definição do Projeto | Estruturar a visão do projeto, elaborar o resumo executivo e definir os objetivos e a organização geral do EcoAção
+Equipe de Planejamento e Qualidade | Assegurar o planejamento eficiente do projeto, վերահ controlar custos, garantir qualidade das entregas e consolidar as diretrizes finais
+
 ## 3.3 Papéis
 | Nome | Posição |
 | :--: | :-----: |
