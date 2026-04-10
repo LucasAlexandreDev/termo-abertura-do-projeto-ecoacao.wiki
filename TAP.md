@@ -136,18 +136,14 @@ Todos do grupos rodaram por todas as posições sendo Full Stack. Abaixo colocam
 - Software implantado e disponível para uso.
 
 **DevOps:**
-- Ambiente de desenvolvimento via container;
-- Gitflow;
 - Pipeline de integração e deploy contínuos;
 - Integração contínua;
-- Ambiente de homologação/produção;
+- Ambiente de produção;
 - Roadmap de deploy contínuo;
 - Evidência de deploy contínuo.
 
 **Product Owner:**
 - Visão de produto;
-- Retorno de Investimento (ROI);
-- Plano de negócio - Canvas;
 - Priorização das issues - visão de produto;
 - Guia de usabilidade/protótipos de identidade visual - identidade visual;
 - Roadmap de produto - MVP + Pitch de venda.
