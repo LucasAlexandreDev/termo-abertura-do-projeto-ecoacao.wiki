@@ -54,25 +54,24 @@ O Aplicativo Social EcoAção será desenvolvido para facilitar na gestão de vo
 # 2. Definição do Projeto
 
 ## 2.1 Visão
-Desenvolver um sistema com foco em facilitar rodízios em restaurantes/pizzarias tanto para os clientes quanto para os funcionários.
-
-A ideia base deste sistema consiste na leitura de um um Qr Code que linka para uma mesa, uma vez em uma mesa, o usuário terá acesso ao cardápio e por meio deste poderá  fazer pedidos para a sua mesa. Neste sistema vários mesas poderão estar abertas simultaneamente e os funcionários poderão visualizar os pedidos de cada mesa para assim atendê-las. Para os donos/gerentes de restaurantes o QRodizio facilitará o gerenciamento dos atendimentos e mesas, além de gerar relatórios para estudos do restaurante.
+Desenvolver uma aplicação que busca engajar comunidades (escolas, bairros, instituições) em ações ecológicas.
+O sistema terá uma área de cadastro, em que o usuário irá colocar informações pessoais básicas. Ao terminar o cadastro, ele poderá ver uma aba de pessoas próximas da sua região, em seguida, irá aparecer uma lista de instituições com endereço para facilitar o encontro das instituições. Além disso, haverá um botão de “Crédito Verde”, no qual poderá trocar por algum benefício. Para facilitar a navegação, terá uma barra de pesquisa. O app terá uma aba de perfil, em que o usuário poderá personalizar o seu perfil para demonstrar suas ações sociais.
 
 ## 2.2 Objetivos
 **Objetivos de negócio:**
-- Sistema funcional/desenvolvido por completo;
-- Agilizar processo de pedido em restaurantes;
-- Agilizar saida de pratos pedidos em rodízio;
-- Facilitar gerenciamento das mesas;
-- Geração de relatórios para acompanhamento do negócio.
+- Objetivo de negócio:
+- Incentivar práticas ambientais;
+- Contribuição com causas sustentáveis;
+- Divulgação de instituições;
+- Facilitar na conexão entre voluntários.
 
 **Objetivos de tecnologia:**
-- Desenvolver um sistema de entrada por meio da leitura de um Qrcode;
+- Desenvolver um sistema que listará instituições próximas e perfis de usuários para comunidade (entre os voluntários)
 
 ## 2.3 Escopo
-- Agilidade no processo do pedido e de rodízio por parte do usuário;
-- Desenvolvimento de sistema web para gerenciamento das mesas e geração dos relatórios por parte do administrador;
-- Desenvolvimento de sistema web com diversas sessões abertas com leitura de Qrcode por parte do cliente.
+- Facilidade da gestão de voluntários;
+- Conexão entre voluntários e instituições;
+- Usar “Crédito Verde” como motivação para práticas ambientais.
 
 ## 2.4 Entregáveis
 | <center>Item</center> | <center>Componentes</center> | <center>Descrição</center> |
