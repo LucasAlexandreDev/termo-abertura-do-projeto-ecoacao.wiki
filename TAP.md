@@ -91,7 +91,10 @@ A ideia base deste sistema consiste na leitura de um um Qr Code que linka para u
 ## 3.2 Stakeholders
 | <center>Stakeholders</center> | <center>Interessado em</center> |
 | :----------: | :------------- |
-| Restaurantes | Solução inovadora para auxiliar no período de pandemia e pós-pandemia |
+| Direção / Patrocinador | Garantir segurança e viabilidade do projeto | 
+  Equipe de desenvolvimento | Aprendizado e entrega do sistema |
+   |  |
+   |  |
 
 ## 3.3 Papéis
 | Nome | Posição |
