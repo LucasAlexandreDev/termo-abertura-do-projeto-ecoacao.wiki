@@ -105,11 +105,12 @@ A ideia base deste sistema consiste na leitura de um um Qr Code que linka para u
 | Equipe de Estratégia e Definição do Projeto | Estruturar a visão do projeto, elaborar o resumo executivo e definir os objetivos e a organização geral do EcoAção |
 | Equipe de Planejamento e Qualidade | Assegurar o planejamento eficiente do projeto, controlar custos, garantir qualidade das entregas e consolidar as diretrizes finais |
 
-﻿## 3.3 Papéis
+## 3.3 Papéis
+
 | Nome | Posição |
 | :--: | :-----: |
 | [Lucas Alexandre](https://github.com/LucasAlexandreDev) | Full Stack |
-| [Matehus Henry](https://github.com/mthenryx) | Full Stack |
+| [Matheus Henry](https://github.com/mthenryx) | Full Stack |
 | [Francisco Wala](https://github.com/FranciscoWala) | Full Stack |
 | [Kayque Almeida](https://github.com/KayqueBrenno1) | Full Stack |
 | [Estela Rufino](https://github.com/EstRufi) | Full Stack |
