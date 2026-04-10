@@ -292,20 +292,19 @@ O planejamento financeiro está diretamente alinhado com os objetivos do projeto
 
 Dessa forma, o investimento realizado garante a entrega de um sistema funcional, alinhado com os objetivos de impacto social e sustentabilidade propostos pelo **EcoAção**.
 
-```
 ## 4.5 Planejamento de Qualidade
-| Processo | Descrição |
-| :------: | :-------- |
-| Gerenciamento de integração | Bastante comunicação entre todos para que como um grupo saibamos o que está acontecendo em todas as pontas |
-| Gerenciamento de escopo | Manter escopo similar ao que foi acordado no início do projeto |
-| Gerencimento do cronograma | Cumprimento dos prazos com o que foi combinado no cronograma, manter eventos com a sequência precisa e atualizada |
-| Gerenciamento de custo | Manter os custos do projeto dentro do que foi acordado no início do projeto, fazer uso dos recursos dentro do orçamento e do tempo de projeto |
-| Gerenciamento da qualidade | Revisão de todo trabalho realizado, templates para issue e pull request, folha de estilo e boas práticas de desenvolvimento de software |
-| Gerenciamento de recurso | Utilizar membros com eficiência, sabendo alocar duplas de pareamento de acordo com o conhecimento, experiência e habilidade de cada um |
-| Gerenciamento de comunicação | Montar estrutura de comunicação eficiente, rápida e fazer o controle de informações de todos os membros |
-| Gerenciamento de risco | Identificar, analisar e controlar riscos, elaborando um plano para que haja resposta rápidas quando surgir |
-| Gerenciamento de projeto | Solução de problemas no momento que eles acontecerem, sempre motivando a equipe e tirando a pressão sobre os membros para que eles possam atingir a melhor produtividade possível |
 
+| Processo | Descrição |
+|----------|----------|
+| Qualidade do código (Java) | O desenvolvimento seguirá boas práticas de programação em Java, incluindo padronização de código (clean code), uso de orientação a objetos e organização em camadas. Todo código será revisado antes de ser integrado ao projeto principal. |
+| Qualidade do Banco de Dados | O banco de dados será projetado com foco em integridade, segurança e desempenho. Serão utilizadas boas práticas como normalização, uso de chaves primárias e estrangeiras, além de controle de acesso aos dados. |
+| Persistência de dados | Garantir que todas as informações dos usuários, instituições e Créditos Verdes sejam armazenadas corretamente, evitando perda de dados. Testes serão realizados para validar inserção, consulta e atualização no banco. |
+| Segurança da informação | Implementação de medidas básicas de segurança, como criptografia de senhas, validação de entradas e controle de acesso, evitando vazamento ou manipulação indevida de dados. |
+| Testes e validação | Realização de testes funcionais para garantir que as funcionalidades principais (cadastro, conexão entre usuários, cálculo de Créditos Verdes) estejam funcionando corretamente. |
+| Controle de versão (GitHub) | Uso do GitHub para versionamento do código, com organização por branches, uso de pull requests e revisão de código para garantir qualidade e rastreabilidade das mudanças. |
+| Documentação do projeto | Manter a documentação atualizada (TAP, arquitetura, decisões técnicas), garantindo que qualquer membro da equipe ou stakeholder consiga entender o sistema. |
+| Padronização e organização | Utilização de templates para issues, commits e documentação, garantindo consistência no desenvolvimento e facilidade de manutenção do projeto. |
+| Monitoramento e melhoria contínua | Durante as releases, o time irá revisar erros, dificuldades e melhorias possíveis, aplicando ajustes contínuos no projeto. |
 ---
 
 # 5. Considerações do Projeto
