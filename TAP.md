@@ -92,7 +92,7 @@ A ideia base deste sistema consiste na leitura de um um Qr Code que linka para u
 
 | Interessado | Interesse |
 |------------|----------|
-| Direção / Patrocinador | Garantir segurança e viabilidade do projeto |
+| Direção/Patrocinador | Garantir segurança e viabilidade do projeto |
 | Equipe de desenvolvimento | Aprendizado e entrega do sistema |
 | BNDES | Fomento a projetos de sustentabilidade e inovação tecnológica com impacto ambiental positivo |
 | Itaú Unibanco | Incentivo a soluções ESG e inovação digital com potencial de mensuração de impacto sustentável |
@@ -101,14 +101,9 @@ A ideia base deste sistema consiste na leitura de um um Qr Code que linka para u
 | Natura | Fortalecimento de iniciativas que promovam impacto socioambiental e engajamento sustentável |
 | Suzano | Incentivo a soluções que contribuam para redução de carbono e economia circular |
 | Comunidade Acadêmica | Desenvolvimento de soluções inovadoras e aprendizado prático em sustentabilidade |
-
-## Stakeholders Internos
-
-Interessado em | Interesse
--------------- | ----------
-Equipe de Governança e Documentação | Garantir a organização do projeto, padronização da documentação no GitHub e definição clara de papéis, responsabilidades e recursos
-Equipe de Estratégia e Definição do Projeto | Estruturar a visão do projeto, elaborar o resumo executivo e definir os objetivos e a organização geral do EcoAção
-Equipe de Planejamento e Qualidade | Assegurar o planejamento eficiente do projeto, վերահ controlar custos, garantir qualidade das entregas e consolidar as diretrizes finais
+| Equipe de Governança e Documentação | Garantir a organização do projeto, padronização da documentação no GitHub e definição clara de papéis, responsabilidades e recursos |
+| Equipe de Estratégia e Definição do Projeto | Estruturar a visão do projeto, elaborar o resumo executivo e definir os objetivos e a organização geral do EcoAção |
+| Equipe de Planejamento e Qualidade | Assegurar o planejamento eficiente do projeto, controlar custos, garantir qualidade das entregas e consolidar as diretrizes finais |
 
 ## 3.3 Papéis
 | Nome | Posição |
