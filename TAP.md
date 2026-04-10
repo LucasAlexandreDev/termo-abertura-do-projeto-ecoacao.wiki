@@ -312,11 +312,16 @@ Dessa forma, o investimento realizado garante a entrega de um sistema funcional,
 ## 5.1 Riscos
 | Descrição | Probabilidade | Impacto | Ações de mitigação |
 | :-------- | :-----------: | :-----: | :----------------- |
-| Desistência de membro | Média | Alto | Acúmulo de função por membro que tiver com menos trabalho para fazer |
-| Ausência constante de membro | Alta | Médio | Identificar o membro com problemas e entregar tarefas mais simples e menos importantes para ele |
-| Atrasos por dificuldades com as tecnologias | Média | Baixo | Atraso inicial em entregas do software por dificuldades com as tecnologias utilizadas |
-| Problemas com computadores de membro da equipe | Média | Baixo | Procurar outro computador para membro com problemas continuar o trabalho |
-| Falta de comunicação | Alta | Médio | Motivar a equipe a se comunicar melhor, encorajar a comunicação, deixar claro a importância da comunicação e reforçar os meios de comunicação oficiais da equipe |
+| Desistência de membro | Média | Alto | Fracionar tarefas para outros membros |
+| Ausência constante de membro | Baixo | Baixo | Conversar com membros e delegar tarefas simples |
+| Atrasos por dificuldades com as tecnologias | Baixo | Baixo | Estudar documentação da tecnologia e tutorias |
+| Problemas com computadores de membro da equipe | Médio | Médio | Manutenção ou substituição do equipamento |
+| Falta de comunicação | Alta | Alta | Realização de gincanas para engajamento de equipe |
+| Complexidade desnecessária | Alta | Alta | Realização de filtragem de ideias |
+| Estimativa irreal | Alta | Alta | Buscar por profissional experiente afim de pesquisar o tempo necessário |
+| Falta de padronização | Médio | Alta | Através de daylys identificar divergências e padronizar processos |
+| Gargalo "Caminho feliz" | Alta | Médio | Estabelecer aos DEV menos experientes uma cultura de realização de testes e ensiná-los a fazer |
+| Dificuldade em pedido de ajuda | Alta | Alto | Realização de atividades com o foco em empatia e conhecimento de pontos fracos dos DEVs |
 
 ## 5.2 Suposições
 - Escopo não irá mudar durante o desenvolvimento do software;
