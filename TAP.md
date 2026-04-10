@@ -96,6 +96,17 @@ A ideia base deste sistema consiste na leitura de um um Qr Code que linka para u
    |  |
    |  |
 
+## Stakeholders
+
+Interessado em | Interesse
+-------------- | ----------
+BNDES | Fomento a projetos de sustentabilidade e inovação tecnológica com impacto ambiental positivo
+Itaú Unibanco | Incentivo a soluções ESG e inovação digital com potencial de mensuração de impacto sustentável
+Santander Brasil | Apoio a iniciativas alinhadas a financiamento verde e transformação digital
+Banco do Brasil | Desenvolvimento de soluções voltadas ao agronegócio sustentável e crédito verde
+Natura | Fortalecimento de iniciativas que promovam impacto socioambiental e engajamento sustentável
+Suzano | Incentivo a soluções que contribuam para redução de carbono e economia circular
+
 ## 3.3 Papéis
 | Nome | Posição |
 | :--: | :-----: |
@@ -104,6 +115,7 @@ A ideia base deste sistema consiste na leitura de um um Qr Code que linka para u
 | [Fábio Teixeira](https://github.com/fabio1079) | Full Stack |
 | [Lucas Midlhey](https://github.com/lucasmidlhey) | Full Stack |
 | [João Pedro Gomes](https://github.com/jppgomes) | Full Stack |
+| Comunidade Acadêmica | Desenvolvimento de soluções inovadoras e aprendizado prático em sustentabilidade
 
 ## 3.4 Responsabilidades
 
