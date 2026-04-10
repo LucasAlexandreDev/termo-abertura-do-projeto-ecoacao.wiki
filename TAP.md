@@ -42,11 +42,12 @@
 ---
 
 # 1. Resumo Executivo
-- Definição do projeto (visão, objetivos, escopo e entregáveis);
-- Organização do projeto (usuários, stakeholders, papéis, responsabilidades);
-- Planejamento do projeto (abordagem, cronograma, planejamento de recursos, financeiro e de qualidade);
-- Considerações do projeto (riscos, suposições e restrições);
-- Referências.
+O Aplicativo Social EcoAção será desenvolvido para facilitar na gestão de voluntários e a conexão entre eles para contribuir com causas sustentáveis, assim podendo incentivar práticas ambientais em comunidades, cidades grandes, interior, etc.
+
+- Desenvolver um sistema de gestão de voluntários e conexão entre eles com instituições.
+- Os desenvolvedores, com ajuda do organizador de uma instituição, irão montar o projeto.
+- O projeto terá três semanas de trabalho, com investimento de R$ 30.000,00
+
 
 ---
 
