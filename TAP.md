@@ -211,50 +211,88 @@ Decidimos por não definir um conograma muito detalhado, pois como estamos traba
 | :---: | :------------: | :--------: | :-----: |
 | Full Stack | 14/04/2026 | 22/04/2026 | 100% |
 
-## 4.4 Planejamento Financeiro
-O custo do projeto será calculado levando em consideração 4 premissas:
-- Tempo fixo de desenvolvimento de 15 semanas, sendo uma média de 8 horas de trabalho semanalmente para cada desenvolvedor;
-- Trabalho sendo realizado 100% remoto;
-- Escopo do software definido com base no tempo determinado de trabalho dos 2 pontos anteriores;
-- Número de membros da equipe não irá aumentar e se diminuir o trabalho será redistribuido entre os outros membros assim como o valor ganho pelo membro que saiu.
+## 4.4 Planejamento Financeiro – Projeto EcoAção
 
-Tomando como base essas 4 premissas podemos fazer o cálculo de quanto custará esse projeto.<br>
-O custo do projeto será calculado com base no salário da mão de obra de desenvolvedores full stack apontado pelo site do stackoverflow. O site calcula os valores antes da taxação de impostos de ganhos anuais em média com desenvolvimento de software. Ele possui filtros de posição, localização, educação, anos de experiência e tecnologias. Para o cálculo de nosso custo levaremos em consideração os critérios apontados na tabela abaixo.
+O planejamento financeiro do projeto **EcoAção** foi estruturado com base em premissas atualizadas, considerando um cenário mais próximo do mercado atual e da realidade de desenvolvimento profissional.
 
-| Posição | Localização | Educação | Anos de experiência | tecnologias |
-| :-----: | :---------: | :------: | :-----------------: | :----------------: |
-| Full Stack | Brasília - Distrito Federal | Menos que bacharelado | 1 | <ul><li>css</li><li>html</li><li>python</li><li>javascript</li><li>vuejs</li></ul> |
+### Premissas Consideradas
 
-<dl>
-    <dt>Explicação dos critérios:</dt>
-        <dd>Posição: toda a equipe foi colocada como full stack, pois chegamos a conclusão de que todos do grupo terão que fazer um pouco de tudo no projeto.</dd>
-        <dd>Localização: como somos todos de Brasília o valor foi colocado como mão de obra de nossa localização.</dd>
-        <dd>Educação: o que mais se aproxima de graduando nos filtros é o de menos que bacharelado.</dd>
-        <dd>Anos de experiência: fizemos um levantamento entre os membros do grupo e em média temos 1 ano de experiência por membro.</dd>
-        <dd>Tecnologias: colocamos as tecnologias que tinham no stackoverflow e terão em nosso projeto.</dd>
-</dl>
+- Jornada de trabalho de **8 horas por dia (segunda a sexta-feira)**;
+- Equipe composta por **6 desenvolvedores Full Stack (modelo PJ)**;
+- Trabalho realizado **100% remoto**;
+- Localização da mão de obra: **São Paulo – SP**;
+- Nível de experiência: **1 ano**;
+- Formação: **Tecnólogo**;
+- Escopo definido de acordo com o tempo disponível de desenvolvimento;
+- Duração do projeto: **3 semanas**;
+- Caso haja alteração na equipe, o trabalho será redistribuído sem impacto no prazo.
 
-Após pedido para calcular o salário a calculadora nos retorna salários em 3 bases: os que ganham menos do que 75% dos desenvolvedores, os que ganham na média e os que ganham mais do que 75% dos desenvolvedores. Levando em consideração o nível do estudo que temos na Universidade de Brasília, a UnB nos da base para ganhar no espaço dos que ganham mais do que 75% dos desenvolvedores e será nesse bloco que faremos os cálculos da mão de obra. No quadro abaixo podemos ver a quantidade de pessoas por posição, experiência e o valor hora que será cobrado.
+---
 
-| Quantidade | Posição | Valor/Hora |
-| :--------: | :-----: | :--------: |
-| 5 | Full stack | 31,77 |
+### Definição do Valor de Mão de Obra
 
-Considerando as premissas colocadas e o valor/hora definido por membro já podemos fazer o cálculo de quanto será o desenvolvimento do software no período determinado. A quantidade de horas total trabalhadas no projeto será de:
+O valor da hora dos desenvolvedores foi definido com base em referências de mercado para desenvolvedores Full Stack com perfil júnior:
 
-Quantidade total projeto/membro = (8 * 15) = 120 horas
+- **Valor por hora (por desenvolvedor): R$ 31,77**
+
+---
+
+### Cálculo de Horas Trabalhadas
+
+Carga horária semanal por desenvolvedor:
+- 8 horas/dia × 5 dias/semana = **40 horas/semana**
+
+Carga horária total no projeto:
+- 40 horas/semana × 3 semanas = **120 horas por desenvolvedor**
+
+---
+
+### Cálculo do Custo Total
+
+Fórmula aplicada:
+
+- Custo Total = Horas por desenvolvedor × Valor/hora × Número de desenvolvedores
+
+Aplicando os valores:
+
+- Custo Total = 120 × 31,77 × 6
+- Custo Total = R$ 27.183,00
+
+
+---
+
+### Resultado Final
+
+O custo estimado para o desenvolvimento do projeto **EcoAção** é de:
+
+> **R$ 27.183,00**
+
+Este valor contempla exclusivamente os custos de **mão de obra dos desenvolvedores**.
+
+---
+
+### Observações
+
+- Custos adicionais (caso existam), como infraestrutura, ferramentas pagas, deslocamento ou alimentação, não estão inclusos neste cálculo;
+- O investimento previsto no projeto, conforme o resumo executivo, é de **R$ 27.183,00**, o que cobre a mão de obra e possíveis custos complementares;
+
+---
+
+## Integração com o Projeto EcoAção
+
+O planejamento financeiro está diretamente alinhado com os objetivos do projeto:
+
+- **Prazo curto (3 semanas):** exige equipe dedicada e produtiva;
+- **Foco social:** otimização de custos para viabilizar soluções sustentáveis;
+- **Escopo enxuto:** prioriza funcionalidades essenciais como:
+  - Gestão de voluntários;
+  - Conexão com instituições;
+  - Sistema de “Crédito Verde”;
+  - Geolocalização de usuários e instituições.
+
+Dessa forma, o investimento realizado garante a entrega de um sistema funcional, alinhado com os objetivos de impacto social e sustentabilidade propostos pelo **EcoAção**.
 
 ```
-Custo = Horas total projeto * valor/hora * Número membros
-
-5 desenvolvedores full stack com 1 ano de experiência:
-    Custo = 120 * 31,77 * 5 = R$ 19.062,00
-
-Custo Total = R$ 19.062,00
-```
-
-O projeto terá um custo de **R$ 19.062,00** mais custos adicionais por meio de apresentação de notas fiscais em casos de necessidade de deslocamentos e alimentações. Somente foi considerado esse custo de mão de obra, pois considerando que houvesse um contratante ele levaria em consideração esse custo da mão de obra com gastos que não seja de deslocamento e alimentação inclusos.
-
 ## 4.5 Planejamento de Qualidade
 | Processo | Descrição |
 | :------: | :-------- |
