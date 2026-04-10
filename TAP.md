@@ -46,8 +46,7 @@ O Aplicativo Social EcoAção será desenvolvido para facilitar na gestão de vo
 
 - Desenvolver um sistema de gestão de voluntários e conexão entre eles com instituições.
 - Os desenvolvedores, com ajuda do organizador de uma instituição, irão montar o projeto.
-- O projeto terá três semanas de trabalho, com investimento de R$ 30.000,00
-
+- O projeto terá três semanas de trabalho, com investimento de R$ 30.000,00.
 
 ---
 
