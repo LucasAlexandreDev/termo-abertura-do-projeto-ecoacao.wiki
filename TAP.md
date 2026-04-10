@@ -180,25 +180,37 @@ Decidimos por não definir um conograma muito detalhado, pois como estamos traba
 
 | Posição | Data de início | Data final | Esforço |
 | :---: | :------------: | :--------: | :-----: |
-| Full Stack | 17/08/2020 | 11/09/2020 | 100% |
+| Full Stack | 01/04/2026 | 07/04/2026 | 100% |
 
 **Release 2**
 
 | Papel | Data de início | Data final | Esforço |
 | :---: | :------------: | :--------: | :-----: |
-| Full Stack | 14/09/2020 | 28/09/2020 | 100% |
+| Full Stack | 06/04/2026 | 13/04/2026 | 100% |
 
 **Release 3**
 
 | Papel | Data de início | Data final | Esforço |
 | :---: | :------------: | :--------: | :-----: |
-| Full Stack | 29/09/2020 | 26/10/2020 | 100% |
+| Full Stack | 02/04/2026 | 15/04/2026 | 100% |
 
 **Release 4**
 
 | Papel | Data de início | Data final | Esforço |
 | :---: | :------------: | :--------: | :-----: |
-| Full Stack | 27/10/2020 | 20/11/2020 | 100% |
+| Full Stack | 14/04/2020 | 20/04/2026 | 100% |
+
+**Release 5**
+
+| Papel | Data de início | Data final | Esforço |
+| :---: | :------------: | :--------: | :-----: |
+| Full Stack | 13/04/2026 | 21/04/2026 | 100% |
+
+**Release 6**
+
+| Papel | Data de início | Data final | Esforço |
+| :---: | :------------: | :--------: | :-----: |
+| Full Stack | 14/04/2026 | 22/04/2026 | 100% |
 
 ## 4.4 Planejamento Financeiro
 O custo do projeto será calculado levando em consideração 4 premissas:
