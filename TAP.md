@@ -1,4 +1,4 @@
-# Termo de Abertura
+# Termo de Abertura do Projeto - EcoaAção
 
 ## Histórico de versão
 
@@ -13,29 +13,18 @@
   </thead>
   <tbody>
     <tr>
-      <td>06/09/2020</td>
-      <td>Fábio Teixeira(<a target="blank" href="https://github.com/fabio1079">fabio1079</a>)</td>
+      <td>10/04/2026</td>
+      <td><a href="https://github.com/LucasAlexandreDev" target="_blank">Lucas Alexandre</a><br>
+          <a href="https://github.com/mthenryx" target="_blank">Matheus Henry</a><br>
+          <a href="https://github.com/FranciscoWala" target="_blank">Francisco Wala</a><br>
+          <a href="https://github.com/KayqueBrenno1" target="_blank">Kayque Almeida</a><br>
+          <a href="https://github.com/EstRufi" target="_blank">Estela Rufino</a><br>
+          <a href="https://github.com/samusilva310109-a11y" target="_blank">Samuel Silva</a><br>
+          <a href="https://github.com/NathanLuna15" target="_blank">Nathan Luna</a><br>
       <td>Criação documento no github/docs</td>
       <td>
       0.1  
-      </td>
-    </tr>
-    <tr>
-      <td>08/09/2020</td>
-      <td> Fábio Teixeira(<a target="blank" href="https://github.com/fabio1079">fabio1079</a>)</td>
-      <td>Adiciona tópicos escopo e custos</td>
-      <td>
-       0.2
-      </td>
-    </tr>
-    <tr>
-      <td>10/09/2020</td>
-      <td>
-        Cauê Mateus Oliveira(<a target="blank" href="https://github.com/caue96">caue96</a>)
-      </td>
-      <td>Restruturação/finalização de tópicos e documento</td>
-      <td>0.3</td>
-    </tr>
+      </tr>
   </tbody>
 </table>
 
@@ -85,7 +74,9 @@ O sistema terá uma área de cadastro, em que o usuário irá colocar informaç�
 ## 3.1 Usuários
 | <center>Usuário</center> |
 | :-----: |
-| Frenquentadores de restaurantes (público diverso) |
+| Voluntários interessados em causas ambientais |
+| Instituições e ONGs sustentáveis |
+| Comunidades locais (escolas, bairros, grupos sociais) |
 
 ## 3.2 Stakeholders
 
@@ -114,6 +105,8 @@ O sistema terá uma área de cadastro, em que o usuário irá colocar informaç�
 | [Kayque Almeida](https://github.com/KayqueBrenno1) | Full Stack |
 | [Estela Rufino](https://github.com/EstRufi) | Full Stack |
 | [Samuel Silva](https://github.com/samusilva310109-a11y) | Full Stack |
+| [Nathan Luna](https://github.com/NathanLuna15) | Full Stack |
+
 
 ## 3.4 Responsabilidades
 
@@ -175,41 +168,55 @@ Decidimos por não definir um conograma muito detalhado, pois como estamos traba
 **Release 4**: Término da aplicação se utilizando do padrão arquitetural definido e deixando as funcionalidade desenvolvidas separadas em módulos, para elas terem sua certa independência para reutilização.
 
 ## 4.3 Planejamento de Recursos
-**Release 1**
 
-| Posição | Data de início | Data final | Esforço |
-| :---: | :------------: | :--------: | :-----: |
-| Full Stack | 01/04/2026 | 07/04/2026 | 100% |
-
-**Release 2**
-
+**Release 1 (Semana 1)**
 | Papel | Data de início | Data final | Esforço |
 | :---: | :------------: | :--------: | :-----: |
-| Full Stack | 06/04/2026 | 13/04/2026 | 100% |
+| Full Stack | 01/04/2026 | 05/04/2026 | 100% |
 
-**Release 3**
+**Atividades:**
+- Definição da arquitetura do sistema;
+- Criação da documentação inicial;
+- Levantamento e organização de requisitos;
+- Divisão de tarefas da equipe.
 
+---
+
+**Release 2 (Semana 2)**
 | Papel | Data de início | Data final | Esforço |
 | :---: | :------------: | :--------: | :-----: |
-| Full Stack | 02/04/2026 | 15/04/2026 | 100% |
+| Full Stack | 08/04/2026 | 12/04/2026 | 100% |
 
-**Release 4**
+**Atividades:**
+- Refinamento dos requisitos;
+- Ajustes na modelagem do sistema;
+- Criação de diagramas UML;
+- Atualização da documentação.
 
+---
+
+**Release 3 (Semana 3 - Parte 1)**
 | Papel | Data de início | Data final | Esforço |
 | :---: | :------------: | :--------: | :-----: |
-| Full Stack | 14/04/2020 | 20/04/2026 | 100% |
+| Full Stack | 15/04/2026 | 19/04/2026 | 100% |
 
-**Release 5**
+**Atividades:**
+- Desenvolvimento da API;
+- Modelagem e implementação do banco de dados;
+- Testes iniciais de integração.
 
+---
+
+**Release 4 (Semana 3 - Parte 2 / Finalização)**
 | Papel | Data de início | Data final | Esforço |
 | :---: | :------------: | :--------: | :-----: |
-| Full Stack | 13/04/2026 | 21/04/2026 | 100% |
+| Full Stack | 20/04/2026 | 22/04/2026 | 100% |
 
-**Release 6**
-
-| Papel | Data de início | Data final | Esforço |
-| :---: | :------------: | :--------: | :-----: |
-| Full Stack | 14/04/2026 | 22/04/2026 | 100% |
+**Atividades:**
+- Finalização da API;
+- Documentação técnica para front-end;
+- Integração entre back-end e front-end;
+- Ajustes finais e validação do sistema.
 
 ## 4.4 Planejamento Financeiro – Projeto EcoAção
 
@@ -218,7 +225,7 @@ O planejamento financeiro do projeto **EcoAção** foi estruturado com base em p
 ### Premissas Consideradas
 
 - Jornada de trabalho de **8 horas por dia (segunda a sexta-feira)**;
-- Equipe composta por **6 desenvolvedores Full Stack (modelo PJ)**;
+- Equipe composta por **7 desenvolvedores Full Stack (modelo PJ)**;
 - Trabalho realizado **100% remoto**;
 - Localização da mão de obra: **São Paulo – SP**;
 - Nível de experiência: **1 ano**;
@@ -255,9 +262,8 @@ Fórmula aplicada:
 
 Aplicando os valores:
 
-- Custo Total = 120 × 31,77 × 6
-- Custo Total = R$ 27.183,00
-
+- Custo Total = 120 × 31,77 × 7
+- Custo Total = R$ 26.686,80
 
 ---
 
@@ -265,7 +271,7 @@ Aplicando os valores:
 
 O custo estimado para o desenvolvimento do projeto **EcoAção** é de:
 
-> **R$ 27.183,00**
+> **R$ 26.686,80**
 
 Este valor contempla exclusivamente os custos de **mão de obra dos desenvolvedores**.
 
@@ -274,7 +280,7 @@ Este valor contempla exclusivamente os custos de **mão de obra dos desenvolvedo
 ### Observações
 
 - Custos adicionais (caso existam), como infraestrutura, ferramentas pagas, deslocamento ou alimentação, não estão inclusos neste cálculo;
-- O investimento previsto no projeto, conforme o resumo executivo, é de **R$ 27.183,00**, o que cobre a mão de obra e possíveis custos complementares;
+- O investimento previsto no projeto, conforme o resumo executivo, é de **R$ 26.686,80**, o que cobre a mão de obra e possíveis custos complementares;
 
 ---
 
