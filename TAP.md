@@ -45,16 +45,20 @@ O Aplicativo Social EcoAção será desenvolvido para facilitar na gestão de vo
 Desenvolver uma aplicação que busca engajar comunidades (escolas, bairros, instituições) em ações ecológicas.
 O sistema terá uma área de cadastro, em que o usuário irá colocar informações pessoais básicas. Ao terminar o cadastro, ele poderá ver uma aba de pessoas próximas da sua região, em seguida, irá aparecer uma lista de instituições com endereço para facilitar o encontro das instituições. Além disso, haverá um botão de “Crédito Verde”, no qual poderá trocar por algum benefício. Para facilitar a navegação, terá uma barra de pesquisa. O app terá uma aba de perfil, em que o usuário poderá personalizar o seu perfil para demonstrar suas ações sociais.
 
-## 2.2 Objetivos
-**Objetivos de negócio:**
-- Objetivo de negócio:
-- Incentivar práticas ambientais;
-- Contribuição com causas sustentáveis;
-- Divulgação de instituições;
-- Facilitar na conexão entre voluntários.
+## 2.2 Objetivo SMART
 
-**Objetivos de tecnologia:**
-- Desenvolver um sistema que listará instituições próximas e perfis de usuários para comunidade (entre os voluntários)
+O projeto EcoAção tem como objetivo desenvolver, no período de 3 semanas, uma aplicação funcional voltada à gestão de voluntários e conexão com instituições sustentáveis, permitindo que usuários realizem cadastro na plataforma, visualizem voluntários e instituições próximas por meio de geolocalização e interajam com ações ambientais disponíveis.
+
+O sistema deverá contemplar, no mínimo, as seguintes funcionalidades principais:
+
+- Cadastro de usuários;
+- Listagem de instituições;
+- Visualização de voluntários da mesma região;
+- Implementação do sistema de “Crédito Verde” como forma de incentivo à participação em práticas sustentáveis.
+
+Ao final do desenvolvimento, espera-se entregar uma aplicação funcional validada por meio de testes realizados pela equipe, garantindo que todas as funcionalidades essenciais estejam operando corretamente e integradas, atendendo ao escopo definido do projeto.
+
+O objetivo do projeto está diretamente alinhado à proposta de incentivar práticas ambientais, fortalecer a conexão entre voluntários e instituições e promover o engajamento sustentável em comunidades, dentro do prazo e recursos estabelecidos.
 
 ## 2.3 Escopo
 - Facilidade da gestão de voluntários;
