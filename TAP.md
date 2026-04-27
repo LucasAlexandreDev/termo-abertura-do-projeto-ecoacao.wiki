@@ -23,7 +23,7 @@
           <a href="https://github.com/NathanLuna15" target="_blank">Nathan Luna</a><br>
       <td>Criação documento no github/docs</td>
       <td>
-      0.1  
+      1.0  
       </tr>
   </tbody>
 </table>
