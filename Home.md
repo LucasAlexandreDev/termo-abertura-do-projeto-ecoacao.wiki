@@ -1,3 +1,5 @@
+
+***
 # Termo de Abertura do Projeto - EcoaAção
 
 ## Histórico de versão
@@ -27,3 +29,4 @@
       </tr>
   </tbody>
 </table>
+***
